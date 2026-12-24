@@ -1,16 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-label="Pedro Ernesto Fernandes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-label="Pedro Ernesto">
   <rect x="1" y="1" width="1278" height="398" rx="28" fill="#f3f6fb" stroke="#e3e9f2" stroke-width="2"/>
   <path d="M722 296c70-170 150-226 240-226s170 56 240 226" fill="none" stroke="#dde8f7" stroke-width="44" stroke-linecap="round"/>
   <circle cx="722" cy="306" r="42" fill="#A9C3E8"/>
   <circle cx="1202" cy="306" r="42" fill="#3B67B0"/>
   <g font-family="Nunito, 'Avenir Next', 'Segoe UI', Helvetica, Arial, sans-serif">
-    <g font-size="66" font-weight="800" fill="#1a2433" letter-spacing="-1">
-      <text x="72" y="150">Pedro Ernesto</text>
-      <text x="72" y="224">Fernandes</text>
-    </g>
-    <g font-size="29" font-weight="600" fill="#56627a">
-      <text x="72" y="284">Medical student building</text>
-      <text x="72" y="322">software for healthcare.</text>
+    <text x="72" y="188" font-size="76" font-weight="800" fill="#1a2433" letter-spacing="-1">Pedro Ernesto</text>
+    <g font-size="30" font-weight="600" fill="#56627a">
+      <text x="72" y="248">Medical student and</text>
+      <text x="72" y="288">software developer in training.</text>
     </g>
   </g>
 </svg>
